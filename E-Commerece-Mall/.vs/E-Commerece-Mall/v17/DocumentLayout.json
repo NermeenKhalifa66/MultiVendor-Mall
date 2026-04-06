@@ -1,0 +1,263 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|c:\\users\\system 10 fix\\downloads\\final\\final\\e-commerece-mall\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|c:\\users\\system 10 fix\\downloads\\final\\final\\e-commerece-mall\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|solutionrelative:controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\obj\\Debug\\net8.0\\E-Commerece-Mall.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net8.0\\E-Commerece-Mall.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|c:\\users\\system 10 fix\\downloads\\final\\final\\e-commerece-mall\\e-commerece-mall.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|solutionrelative:e-commerece-mall.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|c:\\users\\system 10 fix\\downloads\\final\\final\\e-commerece-mall\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|c:\\users\\system 10 fix\\downloads\\final\\final\\e-commerece-mall\\controllers\\srorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|solutionrelative:controllers\\srorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|c:\\users\\system 10 fix\\downloads\\final\\final\\e-commerece-mall\\controllers\\vendorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|solutionrelative:controllers\\vendorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|c:\\users\\system 10 fix\\downloads\\final\\final\\e-commerece-mall\\wwwroot\\uploads\\products\\48f679bd-7df7-4f57-b09f-360f98dc4dbc.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|solutionrelative:wwwroot\\uploads\\products\\48f679bd-7df7-4f57-b09f-360f98dc4dbc.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|c:\\users\\system 10 fix\\downloads\\final\\final\\e-commerece-mall\\wwwroot\\uploads\\products\\19871116-cf0d-4480-89dd-d7764d0d5906.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|solutionrelative:wwwroot\\uploads\\products\\19871116-cf0d-4480-89dd-d7764d0d5906.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|c:\\users\\system 10 fix\\downloads\\final\\final\\e-commerece-mall\\migrations\\20250817195925_addforgetpasswordentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B602187A-66EE-449D-9263-2C425A2C9DF1}|E-Commerece-Mall.csproj|solutionrelative:migrations\\20250817195925_addforgetpasswordentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 210,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAlwAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-05T23:47:15.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TestController.cs",
+              "ToolTip": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\Controllers\\TestController.cs",
+              "RelativeToolTip": "Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T22:56:52.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAOIUAAAAAAAAAAAEwPMUAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-08-17T20:41:20.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "E-Commerece-Mall.http",
+              "DocumentMoniker": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\E-Commerece-Mall.http",
+              "RelativeDocumentMoniker": "E-Commerece-Mall.http",
+              "ToolTip": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\E-Commerece-Mall.http",
+              "RelativeToolTip": "E-Commerece-Mall.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-17T20:02:05.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250817195925_AddForgetPasswordEntity.cs",
+              "DocumentMoniker": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\Migrations\\20250817195925_AddForgetPasswordEntity.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250817195925_AddForgetPasswordEntity.cs",
+              "ToolTip": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\Migrations\\20250817195925_AddForgetPasswordEntity.cs",
+              "RelativeToolTip": "Migrations\\20250817195925_AddForgetPasswordEntity.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T19:59:25.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "E-Commerece-Mall.AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\obj\\Debug\\net8.0\\E-Commerece-Mall.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net8.0\\E-Commerece-Mall.AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\obj\\Debug\\net8.0\\E-Commerece-Mall.AssemblyInfo.cs",
+              "RelativeToolTip": "obj\\Debug\\net8.0\\E-Commerece-Mall.AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T21:14:18.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SroreController.cs",
+              "DocumentMoniker": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\Controllers\\SroreController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SroreController.cs",
+              "ToolTip": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\Controllers\\SroreController.cs",
+              "RelativeToolTip": "Controllers\\SroreController.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAkwAIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T13:46:54.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAcwKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:57:44.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "48f679bd-7df7-4f57-b09f-360f98dc4dbc.jpg - Bitmap [271x249, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\wwwroot\\uploads\\products\\48f679bd-7df7-4f57-b09f-360f98dc4dbc.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\uploads\\products\\48f679bd-7df7-4f57-b09f-360f98dc4dbc.jpg",
+              "ToolTip": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\wwwroot\\uploads\\products\\48f679bd-7df7-4f57-b09f-360f98dc4dbc.jpg - Bitmap [271x249, 24 bit, JPG]",
+              "RelativeToolTip": "wwwroot\\uploads\\products\\48f679bd-7df7-4f57-b09f-360f98dc4dbc.jpg - Bitmap [271x249, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-07T13:42:00.845Z",
+              "EditorCaption": " - Bitmap [271x249, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "19871116-cf0d-4480-89dd-d7764d0d5906.jpg - Bitmap [400x300, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\wwwroot\\uploads\\products\\19871116-cf0d-4480-89dd-d7764d0d5906.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\uploads\\products\\19871116-cf0d-4480-89dd-d7764d0d5906.jpg",
+              "ToolTip": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\wwwroot\\uploads\\products\\19871116-cf0d-4480-89dd-d7764d0d5906.jpg - Bitmap [400x300, 24 bit, JPG]",
+              "RelativeToolTip": "wwwroot\\uploads\\products\\19871116-cf0d-4480-89dd-d7764d0d5906.jpg - Bitmap [400x300, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-07T13:41:59.077Z",
+              "EditorCaption": " - Bitmap [400x300, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VendorController.cs",
+              "DocumentMoniker": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\Controllers\\VendorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VendorController.cs",
+              "ToolTip": "C:\\Users\\system 10 fix\\Downloads\\Final\\Final\\E-Commerece-Mall\\Controllers\\VendorController.cs",
+              "RelativeToolTip": "Controllers\\VendorController.cs",
+              "ViewState": "AgIAAHcBAAAAAAAAAAAkwJYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:44:56.985Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 83,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
